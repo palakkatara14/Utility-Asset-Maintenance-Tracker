@@ -1,0 +1,27 @@
+<div style="width: 300px; height: auto; margin: auto; margin-top: 100px; padding: 20px; border: 2px solid black; border-radius: 8px; display: flex; justify-content: center; align-items: center; flex-direction: column; background-color: #fdfdfd;">
+    
+    <h3 class="mb-3 text-success">Admin Registration</h3>
+    
+    <div style="width: 100%; margin-bottom: 10px;">
+        <label>Username:</label>
+        <input type="text" [(ngModel)]="u.username" class="form-control" placeholder="Enter Admin Name">
+    </div>
+
+    <div style="width: 100%; margin-bottom: 20px;">
+        <label>Password:</label>
+        <input type="password" [(ngModel)]="u.password" class="form-control" placeholder="Create Password">
+    </div>
+
+    <div class="alert alert-info text-center" style="font-size: 12px; padding: 5px; width: 100%;">
+        Note: Technicians are added by Admin directly from the Dashboard.
+    </div>
+
+    <button (click)="registerHandler()" class="btn btn-success w-100 mt-2">Register Admin</button>
+
+    <span>
+    Already have an account:
+    <button routerLink="/login" class="btn btn-link p-0 align-baseline">
+        Login
+    </button>
+    </span>
+</div>

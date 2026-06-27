@@ -1,0 +1,46 @@
+/* Card styling */
+.technician-card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  position: relative;
+  transition: box-shadow 0.3s ease;
+}
+ 
+.technician-card:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+ 
+/* Skill badge */
+.skill-badge {
+  background-color: #007bff;
+  color: #fff;
+  padding: 6px 12px;
+  border-radius: 12px;
+  font-size: 0.85rem;
+}
+ 
+/* Delete icon button */
+.icon-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+}
+ 
+.delete-icon {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+}
+ 
+.delete-icon i {
+  font-size: 1.2rem;
+  color: #94363f; /* red trash icon */
+  transition: color 0.2s ease;
+}
+ 
+.delete-icon i:hover {
+  color: #a24851; /* darker red on hover */
+}
+ 
+ 

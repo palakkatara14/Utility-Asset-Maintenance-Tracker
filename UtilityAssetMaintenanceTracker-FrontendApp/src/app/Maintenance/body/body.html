@@ -1,0 +1,53 @@
+<div class="sub-navbar">
+  <div class="sub-nav-container">
+    
+    <div class="search-box">
+      <span class="search-icon">🔍</span>
+      <input 
+        type="number" 
+        [(ngModel)]="searchId" 
+        (keyup.enter)="executeSearch()"
+        placeholder="Enter Plan ID and press Enter..." />
+              <!-- a shortcut handler when user presses the enter key inside the specific textbox,it fires search method -->
+    </div>
+    
+    <div class="sub-nav-right">
+      <button class="get-task-btn" routerLink="/admin-dashboard/get-tasks">Get Tasks</button> 
+      <button class="create-plan-btn" (click)="openCreatePlanModal()">+ Create Plan</button>
+    </div>
+    
+  </div>
+</div>
+
+<div class="routing-view-container" [ngClass]="{'blur-background': showModal || showUpdateModal || showAddTaskModal}">
+  <router-outlet></router-outlet>
+</div>
+
+<!--model-overlay:css class used to build resposnive,fullscreen modal backdrops-->
+<div class="modal-overlay" *ngIf="showModal" (click)="closeModal()">
+  <div class="modal-content" (click)="$event.stopPropagation()">
+    <button class="close-modal-x" (click)="closeModal()">&times;</button>
+    <app-add-plans (planAddedSuccessfully)="onPlanAdded()"></app-add-plans>
+  </div>
+</div>
+<!--stopprogation:stop events so that you can add new tasks-->
+
+<div class="modal-overlay" *ngIf="showUpdateModal" (click)="closeUpdateModal()">
+  <div class="modal-content" (click)="$event.stopPropagation()">
+    <button class="close-modal-x" (click)="closeUpdateModal()">&times;</button>
+    <app-update-plan 
+      [selectedPlanId]="planIdToUpdate" 
+      (planUpdatedSuccessfully)="onPlanUpdated()">
+    </app-update-plan>
+  </div>
+</div>
+
+<div class="modal-overlay" *ngIf="showAddTaskModal" (click)="closeAddTaskModal()">
+  <div class="modal-content" (click)="$event.stopPropagation()">
+    <button class="close-modal-x" (click)="closeAddTaskModal()">&times;</button>
+    <app-add-task 
+      [selectedPlanId]="planIdForTask" 
+      (taskAddedSuccessfully)="onTaskAdded()">
+    </app-add-task>
+  </div>
+</div>
