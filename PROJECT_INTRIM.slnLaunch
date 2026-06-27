@@ -1,0 +1,31 @@
+[
+  {
+    "Name": "StartAll",
+    "Projects": [
+      {
+        "Path": "..\\..\\AssetService\\AssetService - Copy\\AssetService.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "AuthService\\AuthService.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "..\\..\\WorkOrderService 1\\WorkOrderService\\WorkOrderService.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "API Gateway\\API Gateway.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "..\\..\\MaintenanceService 2\\MaintenanceService\\MaintenanceService.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "..\\..\\TechnicianService_\\TechnicianService\\TechnicianService.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/Test/">
+    <Project Path="asset.Test/Asset.Test.csproj" Id="193784aa-26c7-4075-906a-53b79035ddb2" />
+    <Project Path="plan.Test/Plan.Test.csproj" Id="11928134-1d52-49c5-963b-fcfa7d47b4e2" />
+    <Project Path="technicians.Test/Technicians.Test.csproj" Id="d9694293-d9a6-414d-8fbf-f17f976b6c43" />
+    <Project Path="Utility.Tests/Workorders.Test.csproj" Id="8767c4c5-e754-4f25-af7d-d787161f8f6f" />
+  </Folder>
+  <Project Path="../../AssetService/AssetService - Copy/AssetService.csproj" />
+  <Project Path="../../MaintenanceService 2/MaintenanceService/MaintenanceService.csproj" />
+  <Project Path="../../TechnicianService_/TechnicianService/TechnicianService.csproj" />
+  <Project Path="../../WorkOrderService 1/WorkOrderService/WorkOrderService.csproj" />
+  <Project Path="API Gateway/API Gateway.csproj" Id="16d70d0a-61c7-4cd5-92b5-efe1a9e42822" />
+  <Project Path="AuthService/AuthService.csproj" />
+</Solution>
