@@ -1,12 +1,80 @@
-div{
-    border: 2px solid black;
-    margin: 20px;
-    padding: 40px;
+div {
+  border: none;
+  margin: 30px auto;
+  padding: 40px;
+  max-width: 600px;
+  background: #f9f9f9;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
-h3{
-    display: inline;
-    margin: 20px;
+ 
+h3 {
+  display: block;
+  margin: 20px 0 10px;
+  font-size: 1.2rem;
+  color: #333;
+  font-weight: 600;
 }
-input{
-    margin: 10px;
+ 
+input, select {
+  margin: 10px 0;
+  padding: 10px 12px;
+  width: 100%;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+ 
+input:focus, select:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 6px rgba(0,123,255,0.3);
+  outline: none;
+}
+ 
+button {
+  margin-top: 20px;
+  padding: 10px 18px;
+  font-size: 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+ 
+.btn-success {
+  background-color: #28a745;
+  border: none;
+  color: #fff;
+}
+ 
+.btn-success:hover {
+  background-color: #218838;
+  transform: scale(1.05);
+}
+ 
+.btn-primary {
+  background-color: #007bff;
+  border: none;
+  color: #fff;
+}
+ 
+.btn-primary:hover {
+  background-color: #0069d9;
+  transform: scale(1.05);
+}
+ 
+select option[disabled] {
+  color: #888;
+}
+ 
+div[style*="border: 1px dashed"] {
+  background: #fff;
+  border-radius: 8px;
+  border: 1px dashed #aaa !important;
+}
+ 
+.alert {
+  color: #d9534f;
+  font-weight: 500;
 }
